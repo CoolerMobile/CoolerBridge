@@ -6,7 +6,6 @@
       "name": "CoolerBridge",
       "dependencies": {
         "@hono/zod-validator": "^0.9.1",
-        "drizzle-kit": "^0.31.11",
         "drizzle-orm": "^0.45.4",
         "expo-server-sdk": "^8.0.0",
         "hono": "^4.13.16",
@@ -18,6 +17,7 @@
         "@danfq/nextver": "^1.0.0",
         "@types/bun": "latest",
         "dotenv": "^18.0.9",
+        "drizzle-kit": "^0.31.11",
         "prettier": "^3.9.10",
       },
     },
